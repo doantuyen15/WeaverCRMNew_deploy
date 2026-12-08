@@ -1,0 +1,1 @@
+import{a,i as t,R as n,b as p,g as i}from"./index-D3rKlhM9.js";const o="6LcYOxUtAAAAAOzoWDVg-zLGNiNsRKhVqNl6kvep";let e;async function s(){return e??(e=a??t(p,{provider:new n(o),isTokenAutoRefreshEnabled:!0})),(await i(e)).token}export{s as agentAppCheckToken};
